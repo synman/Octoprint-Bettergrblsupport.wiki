@@ -48,3 +48,6 @@ Pay special attention to the following config.yaml configuration parameters:
 * plugins / _disabled / printer_safety_check
 * appearance / components / disabled / tab 
 * gcodeViewer
+
+## Screenshots
+
