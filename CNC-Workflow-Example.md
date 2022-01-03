@@ -26,6 +26,7 @@ All GCode files for your job have been generated and are uploaded Octoprint.
 18. Soft Reset your machine via Soft Reset button
 19. Set Working Plane Home/Origin (Crosshairs button below the axis selection panel) for Z
 20. Raise Z axis 5 or so mm up to clear it from your work piece
+21. Start your job
 
 
 **Some Notes**
