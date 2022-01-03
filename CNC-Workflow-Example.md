@@ -1,6 +1,6 @@
 **Assumptions**
 
-All GCode files for your job have been generated and are uploaded Octoprint.
+All GCode files for your job have been generated and uploaded to Octoprint.
 
 
 **Steps**
@@ -25,13 +25,17 @@ All GCode files for your job have been generated and are uploaded Octoprint.
 17. Working Plane Home your Z axis (home button in the middle of the jogging panel)
 18. Soft Reset your machine via Soft Reset button
 19. Set Working Plane Home/Origin (Crosshairs button below the axis selection panel) for Z
-20. Raise Z axis 5 or so mm up to clear it from your work piece
+20. Raise Z axis in small increments so it can clear any obstacles between its current position and machine home
+21. Jog X/Y manually to get close to machine home (if necessary)
+22. Machine Home via Machine Home button
+23. Working Plane Home your XY axes (home button in the middle of the jogging panel)
+24. Verify your starting point is in the same place you set it in 6.  If it is wrong, go back to step 5
 21. Start your job
 
 
 **Some Notes**
 
-16-20 are necessary to convert the temporary home position (includes the offset of your touch plate) for Z, set by Z-Probing, into a permanent one.  If you skip this step, your machine will lose reference for the Z axis after a subsequent reset.  If not caught this could cause you to exceed limits / alarm the machine and have to start over from #9
+16-20 are necessary to convert the temporary home position (includes the offset of your touch plate) for Z, set by Z-Probing, into a permanent one.  If you skip this step, your machine will lose reference for the Z axis after a subsequent reset.  If not caught, this could cause you to exceed limits / alarm the machine and have to start over from step 9.
 
 
 **Subsequent Tool paths**
