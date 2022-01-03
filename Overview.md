@@ -54,9 +54,9 @@ Pay special attention to the following config.yaml configuration parameters.  Th
 
 ![](https://user-images.githubusercontent.com/1299716/147965674-d2a203d7-dc21-4e19-bcaa-9cef05007cae.png)
 
-![](https://user-images.githubusercontent.com/1299716/147965811-c8b890ec-7d98-4ee1-a82b-b1472a0ec933.png)
-
 ![](https://user-images.githubusercontent.com/1299716/147965814-58f87eb9-4d41-4061-964e-a2517012f900.png)
+
+![](https://user-images.githubusercontent.com/1299716/147965811-c8b890ec-7d98-4ee1-a82b-b1472a0ec933.png)
 
 ![](https://user-images.githubusercontent.com/1299716/68447249-4b266980-01ad-11ea-8712-f1bb9b45deb4.png)
 
