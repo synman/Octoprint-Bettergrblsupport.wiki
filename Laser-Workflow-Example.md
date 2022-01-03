@@ -15,7 +15,7 @@ Your machine does not have an adjustable Z axis
 1. Jog X/Y to the same starting point (Datum) you identified in your slicer in relation to the workpiece you've placed
 1. Select XY axis in the axis selection panel
 1. Set Working Plane Home/Origin (Crosshairs button below the axis selection panel) for XY
-1. Adjust your laser focus / position manually (or via Z jogging if available)
+1. Adjust your laser focus / z position manually (or via Z jogging if available)
 1. Machine Home via Machine Home button
 1. Working Plane Home your XY axes (home button in the middle of the jogging panel)
 1. Verify your starting point is in the same place you set it in 6.  If it is wrong, go back to step 4
