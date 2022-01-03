@@ -2,7 +2,6 @@
 
 All GCode files for your job have been generated and uploaded to Octoprint.
 
-![](https://user-images.githubusercontent.com/1299716/147916286-cfd84110-21fd-4bed-852b-800aad2cc897.png)
 
 **Steps**
 
@@ -43,3 +42,5 @@ All GCode files for your job have been generated and uploaded to Octoprint.
 
 You must redo 9-20 if you are performing an actual tool change or anything that would alter the Z axis work home position. If you followed the steps correctly, X, Y, and Z are all properly stored in the Working Plane Home / Origin storage (G54) location and can be navigated back to by hitting the Working Plane Home button (home button in the middle of the jogging panel) for XY only.  This protects Z from running into anything on or above your workpiece in the spindle's path as it moves around.
 
+
+![](https://user-images.githubusercontent.com/1299716/147916286-cfd84110-21fd-4bed-852b-800aad2cc897.png)
