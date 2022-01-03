@@ -2,6 +2,7 @@
 
 All GCode files for your job have been generated and uploaded to Octoprint.
 
+![](https://user-images.githubusercontent.com/1299716/147916286-cfd84110-21fd-4bed-852b-800aad2cc897.png)
 
 **Steps**
 
