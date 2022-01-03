@@ -1,11 +1,11 @@
 ![](https://user-images.githubusercontent.com/1299716/147966578-d77ff3cf-a3ef-4922-a1a1-299abb03e36a.jpg)
 
-**Assumptions**
+## Assumptions
 
 All GCode files for your job have been generated and uploaded to Octoprint.
 
 
-**Steps**
+## Steps
 
  1. Machine Home via Machine Home button
  2. Jog your spindle to an area out of the way of where you will be placing your workpiece
@@ -35,12 +35,12 @@ All GCode files for your job have been generated and uploaded to Octoprint.
 21. Start your job
 
 
-**Some Notes**
+## Some Notes
 
 16-20 are necessary to convert the temporary home position (includes the offset of your touch plate) for Z, set by Z-Probing, into a permanent one.  If you skip this step, your machine will lose reference for the Z axis after a subsequent reset.  If not caught, this could cause you to exceed limits / alarm the machine and have to start over from step 9.
 
 
-**Subsequent Tool paths**
+## Subsequent Tool paths
 
 You must redo 9-20 if you are performing an actual tool change or anything that would alter the Z axis work home position. If you followed the steps correctly, X, Y, and Z are all properly stored in the Working Plane Home / Origin storage (G54) location and can be navigated back to by hitting the Working Plane Home button (home button in the middle of the jogging panel) for XY only.  This protects Z from running into anything on or above your workpiece in the spindle's path as it moves around.
 
