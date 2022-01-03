@@ -31,7 +31,7 @@ All GCode files for your job have been generated and are uploaded Octoprint.
 
 **Some Notes**
 
-16-20 are necessary to convert the temporary home position (includes the offset of your touch plate) into a permanent one.  If you skip this step, your machine will lose reference for the Z axis after a subsequent reset.  If not caught this could cause you to exceed limits / alarm the machine and have to start over from #9
+16-20 are necessary to convert the temporary home position (includes the offset of your touch plate) for Z, set by Z-Probing, into a permanent one.  If you skip this step, your machine will lose reference for the Z axis after a subsequent reset.  If not caught this could cause you to exceed limits / alarm the machine and have to start over from #9
 
 
 **Subsequent Tool paths**
