@@ -7,8 +7,7 @@ The typical means of receiving updates is through the (default) stable release c
 ### Release Candidate Channel
 Another option is to subscribe to the Release Candidate channel.  The channel receives updates with more frequency than the stable channel, but poses some risk because not all (known) scenarios have been tested.   While in an active development cycle, Release Candidates can be cut 1-7 times a week, depending on how quickly I'm moving features out.
 
-Default Release Channels for receiving bgs updates (Octoprint Settings / Octoprint / Software Update:
-
+Default Release Channels for receiving bgs updates (Octoprint Settings / Octoprint / Software Update):
 ![](https://user-images.githubusercontent.com/1299716/147988345-a379bf6c-eacc-4cfc-a0f9-89e800926898.png)
 
 ### DEV Commit Channel
