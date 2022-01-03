@@ -8,5 +8,5 @@ https://github.com/synman/Octoprint-Bettergrblsupport/wiki/CNC-Workflow-Example
 
 ***
 
-**Facebook Group
+**Facebook Group**
 https://www.facebook.com/groups/1304168293366369/
