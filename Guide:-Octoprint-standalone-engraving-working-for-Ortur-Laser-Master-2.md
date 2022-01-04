@@ -6,15 +6,15 @@
 * If you have never worked with Octoprint before, this guide is probably not for you. I will not go into the details of installing or using Octoprint.
 * Use a separate instance (or Raspberry Pi) for your Octoprint Laser version; do not use the same instance for your 3D printer. This will mess stuff up.
 
-## Step 1
+# Step 1
 * Tape off the 5v pin on your USB cable connecting to the laser.Honestly, I have no idea why this isnt widely known for this laser, as it is widely known for Octoprint. This step is REALLY useful even if you choose not to use Octoprint.
 * If you do not do this, the laser (or your 3Dprinter) will draw power from your USB connection as well as from the powersupply. This is a cause for a lot of random disconnects and connectivity errors. https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574
 
-## Step 2
+# Step 2
 
 * Install Octoprint, preferably on a Raspberry Pi, making it Octopi. https://octoprint.org/
 
-## Step 3
+# Step 3
 * Install the plugin Bettergrblsupport through the Octoprint Plugin manager https://github.com/synman/Octoprint-Bettergrblsupport
 * DO NOT CHANGE ANY OF THE SETUP VALUES; Check if they match the guide in above link.
 * In Octoprint Settings; Features: Disable Temperature Graph
@@ -28,7 +28,7 @@
 * This Gcode is to mitigate rounding errors that can lead to end-of-print homing travel movements giving 'out of bounds' errors. See issue at Lightburn: https://forum.lightburnsoftware.com/t/rounding-error-creates-out-of-bounds-movement-and-raises-alarm/49878
 * ![Gcode script](https://preview.redd.it/5ifzh7ut2tt71.png?width=2169&format=png&auto=webp&s=92c22b9230809113189dd7c575f60e65f7f1fa64)
 
-## Step 4
+# Step 4
 
 * Set up a printer profile with the following values:
 * ![](https://preview.redd.it/2tvr8ia4t9t71.jpg?width=544&format=pjpg&auto=webp&s=1b10d38e740df3c1feff9082e4c57573912bf378)
@@ -37,7 +37,7 @@
 * ![](https://preview.redd.it/koda5rl9t9t71.jpg?width=551&format=pjpg&auto=webp&s=8a11dba55be73d0a16c3c0beecaf2e24313a7401)
 * (Speed rates might be able to be higher)
 
-## Step 5
+# Step 5
 
 * Hookup the Laser USB cable to your Octopi, Power on your laser with the powerbutton on the laser. Wait until it has finished its homing sequence.
 
@@ -47,7 +47,7 @@
 
 * ![](https://preview.redd.it/dy1xofucu9t71.jpg?width=953&format=pjpg&auto=webp&s=b5a63c0bd7596f20003c0ae39abb46e1d251caf8)
 
-## Step 6
+# Step 6
 
 * You should now have a working connection with your laser. If you don't, retrace your steps.
 
@@ -60,7 +60,7 @@
 * You can move the carriage to 'working 0.0' with the little house inside the arrow buttons. This feature is really handy when using an engraved grid where your 0.0 isnt exactly where your endstops are.
 
 
-## Step 7
+# Step 7
 
 * Load up your design in your favorite tool; in my case; Lightburn.
 
@@ -72,14 +72,14 @@
 
 * ![](https://preview.redd.it/8s9oeslvx9t71.png?width=2216&format=png&auto=webp&s=432dbd8eb72dcba57d1a820a1152cfa73535d3d0)
 
-## Step 8
+# Step 8
 
-## Export your gcode.
+* Export your gcode.
 
 * Note; manually type the file extention as **.GCODE** ; the first time it tries to name it as .gc and this isn't a recognised format in Octoprint.
 * ![](https://preview.redd.it/f7mlxehhy9t71.png?width=586&format=png&auto=webp&s=21183a56b2f1890bad542ec896c130918a1ca490)
 
-## Step 9
+# Step 9
 
 * Drag&drop your gcode in Octoprint.
 
@@ -97,7 +97,7 @@
 
 * ![](https://preview.redd.it/w02ofxt24tt71.png?width=953&format=png&auto=webp&s=1dfb39c9ad55422c8dcedeb36e5af2554517fe8a)
 
-## Step 10
+# Step 10
 
 * Everything set?
 
@@ -105,15 +105,15 @@
 
 * Go
 
-## Cancelling a print
+# Cancelling a print
 
 * Cancelling a print takes time and will often disconnect your printer on error.
 
 * Better route seems to be to 'pause' and wait until it is paused (this isnt instant) and then restart or cancel.
 
-## Error states
+# Error states
 *  When your printer is halted due to an error, you can click the 'unlock' button in the GRBL Control. You do need to HOME your printer afterwards.
 
-## Endless possibilities
+# Endless possibilities
 
 I have Octoprint hooked up to my Home Assistant through MQTT. This enables me to automatically start a powerswitch with my aquariumpump for air assist when i start a print and 10s after finishing turn it off again. Also, this starts my bigger exhaust for smoke extraction outdoors. With Home Assistant and MQTT you can literally connect everything to everything, too much to go into here. For more about that, visit https://www.home-assistant.io/
