@@ -30,7 +30,7 @@ Here are some of bgs's capabilities (as of v2.0.0):
 Install via the bundled [Plugin Manager](https://docs.octoprint.org/en/master/bundledplugins/pluginmanager.html)
 or manually using this URL:
 
-    https://github.com/synman/OctoPrint-Bettergrblsupport/archive/master.zip
+    https://github.com/synman/Octoprint-Bettergrblsupport/archive/refs/heads/master.zip
 
 
 ## Configuration
