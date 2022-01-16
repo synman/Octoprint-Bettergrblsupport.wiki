@@ -4,7 +4,7 @@ This page is a work in progress as bgs's probing abilities are being further bui
 
 
 ## Probe Related Settings
-![](https://user-images.githubusercontent.com/1299716/149637654-9f14e065-af46-43c8-af84-c5ece76987fc.png)
+<img src="https://user-images.githubusercontent.com/1299716/149637654-9f14e065-af46-43c8-af84-c5ece76987fc.png" width="450px"/>
 
 * **Confirm all Z-Probe actions** - Once you are familiar with how multi point probing works you may decide to skip the confirmation steps for acknowledging spindle x/y axes movement.  This will speed up the process of traveling from location to location.  All actual probing commands require confirmation prior to initiating them.
 * **Z-Probe Method** - Can be _Single Point Z-Probe_ or _Multi Point Z-Probe_.  Further details are provided below.
