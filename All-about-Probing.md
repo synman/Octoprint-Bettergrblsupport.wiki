@@ -23,7 +23,7 @@ Upon confirmation, the operation is initiated and, assuming the probe makes cont
 
 This setting is not persistent.  It will not survive a power cycle and / or reset of the machine.  
 
-To save it to the machine's EEPROM storage, after the probe operations completes you should select the Z axis via the Axis selection bar, click the Axis Home button, wait for the Z Axis to arrive at the calculated position, click the Soft Reset button, and then click the Axis Set Origin button.
+To save it to the machine's EEPROM storage, after the probe operation completes you should select the Z axis via the **Axis Selection Bar**, click the **Go to Work Home button**, wait for the Z Axis to arrive at the calculated position, click the **Soft Reset button**, and then click the **Set Work Home button**.
 
 
 ## Multi Point Z-Probe
