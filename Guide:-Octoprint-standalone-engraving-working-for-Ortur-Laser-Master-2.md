@@ -18,11 +18,11 @@
 ## 3 : Install the plugin
 * Install the plugin Bettergrblsupport through the Octoprint Plugin manager https://github.com/synman/Octoprint-Bettergrblsupport
 * DO NOT CHANGE ANY OF THE SETUP VALUES; Check if they match the guide in above link.
-* In Octoprint Settings; Features: Disable Temperature Graph
+* In Octoprint Settings; Features: Disable Temperature Graph <span style="background-color: #FFFF00">The plugin already does this</span>
 * If you have multiple Octopi's (e.g. for your 3Dprinter), it is handy to set a different Title and Color in Appearance
-* DO NOT install the 'UI Customiser' plugin, this will break functionality.
+* DO NOT install the 'UI Customiser' plugin, this will break functionality.** UI Customizer works great - I use it on all my machines**
 * Gcode Scripts, clear out ALL scripts. (By default 'after print job is cancelled' is filled.
-* Set 'After serial connection to printer is established':
+* Set 'After serial connection to printer is established': - **this should be a personal preference - not everyone wants to automatically home on connection -- especially if their machine has brackets / etc which may interfere with home travel**
 > $H
 >
 > G0 X0.1 Y0.1
