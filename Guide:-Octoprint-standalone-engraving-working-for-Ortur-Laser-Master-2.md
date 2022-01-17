@@ -22,7 +22,7 @@
 * If you have multiple Octopi's (e.g. for your 3Dprinter), it is handy to set a different Title and Color in Appearance
 * DO NOT install the 'UI Customiser' plugin, this will break functionality. --- **UI Customizer works great - I use it on all my machines**
 * Gcode Scripts, clear out ALL scripts. (By default 'after print job is cancelled' is filled.
-* Set 'After serial connection to printer is established': --- **this should be optional**
+* Set 'After serial connection to printer is established': 
 > $H
 >
 > G0 X0.1 Y0.1
