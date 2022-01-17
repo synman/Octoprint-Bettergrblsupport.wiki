@@ -18,18 +18,18 @@
 ## 3 : Install the plugin
 * Install the plugin Bettergrblsupport through the Octoprint Plugin manager https://github.com/synman/Octoprint-Bettergrblsupport
 * DO NOT CHANGE ANY OF THE SETUP VALUES; Check if they match the guide in above link.
-* In Octoprint Settings; Features: Disable Temperature Graph <span style="background-color: #FFFF00">The plugin already does this</span>
+* In Octoprint Settings; Features: Disable Temperature Graph --- **The plugin already does this**
 * If you have multiple Octopi's (e.g. for your 3Dprinter), it is handy to set a different Title and Color in Appearance
-* DO NOT install the 'UI Customiser' plugin, this will break functionality.** UI Customizer works great - I use it on all my machines**
+* DO NOT install the 'UI Customiser' plugin, this will break functionality. --- **UI Customizer works great - I use it on all my machines**
 * Gcode Scripts, clear out ALL scripts. (By default 'after print job is cancelled' is filled.
-* Set 'After serial connection to printer is established': - **this should be a personal preference - not everyone wants to automatically home on connection -- especially if their machine has brackets / etc which may interfere with home travel**
+* Set 'After serial connection to printer is established': --- **this should be optional**
 > $H
 >
 > G0 X0.1 Y0.1
 * This Gcode is to mitigate rounding errors that can lead to end-of-print homing travel movements giving 'out of bounds' errors. See issue at Lightburn: https://forum.lightburnsoftware.com/t/rounding-error-creates-out-of-bounds-movement-and-raises-alarm/49878
 * ![Gcode script](https://preview.redd.it/5ifzh7ut2tt71.png?width=2169&format=png&auto=webp&s=92c22b9230809113189dd7c575f60e65f7f1fa64)
 
-## 4: Printer Profile
+## 4: Printer Profile --- **this changed around v2.0.0 when I introduced the Default Grbl Profile.  You need not setup a profile but rather use the one Better Grbl Support provides you.  Currently Octoprint ignores all options within the profile (such as the ones listed here) with the exception of the Extruder count.  It compares the Extruder count against the tool # provided in gcode and if the tool # in gcode is greater than the extruder count octoprint gets really annoyed.  This is why you'll see I've set extruder count to 100**
 
 * Set up a printer profile with the following values:
 * ![](https://preview.redd.it/2tvr8ia4t9t71.jpg?width=544&format=pjpg&auto=webp&s=1b10d38e740df3c1feff9082e4c57573912bf378)
@@ -77,7 +77,7 @@
 
 * Export your gcode.
 
-* Note; manually type the file extention as **.GCODE** ; the first time it tries to name it as .gc and this isn't a recognised format in Octoprint.
+* Note; manually type the file extention as **.GCODE** ; the first time it tries to name it as .gc and this isn't a recognised format in Octoprint. --- **You do not need to change the extension any longer.   I have added hooks to the plugin that will automatically rename a .gc or .nc file to a .gcode file upon upload**
 * ![](https://preview.redd.it/f7mlxehhy9t71.png?width=586&format=png&auto=webp&s=21183a56b2f1890bad542ec896c130918a1ca490)
 
 ## 9: Loading your file in Octoprint
@@ -109,7 +109,7 @@
 # Usage
 ## Cancelling a print
 
-* Cancelling a print takes time and will often disconnect your printer on error.
+* Cancelling a print takes time and will often disconnect your printer on error.  --- **this should work a lot better in v2.1.0+**
 
 * Better route seems to be to 'pause' and wait until it is paused (this isnt instant) and then restart or cancel.
 
