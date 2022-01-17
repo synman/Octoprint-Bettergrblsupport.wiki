@@ -6,7 +6,7 @@ This page is a work in progress as bgs's probing abilities are being further bui
 ## Probe Related Settings
 <img src="https://user-images.githubusercontent.com/1299716/149637654-9f14e065-af46-43c8-af84-c5ece76987fc.png" width="450px"/>
 
-* **Confirm all Z-Probe actions** - Once you are familiar with how multi point probing works you may decide to skip the confirmation steps for acknowledging spindle x/y axes movement.  This will speed up the process of traveling from location to location.  All actual probing commands require confirmation prior to initiating them.
+* **Confirm all Z-Probe actions** - Once you are familiar with how multi point probing works you may decide to skip the confirmation steps for acknowledging spindle x/y axes movement.  This will speed up the process of traveling from location to location.  All actual probing commands require confirmation prior to initiating them when performing a Multi Point probe.  Unselecting this option will skip the confirmation step for initiating a Single Point probe.
 * **Z-Probe Method** - Can be _Single Point Z-Probe_ or _Multi Point Z-Probe_.  Further details are provided below.
 * **Multipoint Calculation** - Can be _Highest_, _Lowest_, _Mean distance_, or _Average distance_.  Further details are provided below.
 * **Touchplate Height** - The height of your touch plate measured in millimeters.  This value will be automatically subtracted from probing results.
