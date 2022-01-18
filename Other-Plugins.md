@@ -10,7 +10,7 @@ So let's set the negatives aside and focus on what does work 🥇
 # Fully Functional
 * UI Customizer (not at the same time as Themeify)
 * Themeify (not at the same time as UI Customizer)
-* Custom Control Editor (as of v2.1.3)
+* Custom Control Editor (as of v2.1.3) *
 * System Command Editor
 * FileManager
 * GCode System Commands
@@ -18,6 +18,8 @@ So let's set the negatives aside and focus on what does work 🥇
 * PSU Control
 * Gcode Editor
 * Resource Monitor
+
+* The official plugin is broken and will periodically delete controls.  Here is a good fork that fixes this bug:  https://github.com/jneilliii/octoprint-customControl/archive/devel.zip
 
 # With Some Limitations
 * Timelapse - while not a plugin Timelapse works great so long as you use TIMED Timelapse mode
