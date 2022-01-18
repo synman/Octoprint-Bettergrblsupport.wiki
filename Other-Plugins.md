@@ -19,7 +19,7 @@ So let's set the negatives aside and focus on what does work 🥇
 * Gcode Editor
 * Resource Monitor
 
-* The official plugin is broken and will periodically delete controls.  Here is a good fork that fixes this bug:  https://github.com/jneilliii/octoprint-customControl/archive/devel.zip
+\* The official plugin is broken and will periodically delete controls.  Here is a good fork that fixes this bug:  https://github.com/jneilliii/octoprint-customControl/archive/devel.zip
 
 # With Some Limitations
 * Timelapse - while not a plugin Timelapse works great so long as you use TIMED Timelapse mode
