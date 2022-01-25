@@ -2,7 +2,7 @@
 # Overview
 If your machine is equipped, usage of a probe and touch plate greatly simplifies the process for establishing your working origin / home position.  There are a couple flavors of touch plates available and this is an important consideration when introducing probing into your CNC workflow.
 
-A typical touch plate is nothing more than a square conductor block and easily solves setting your home position for your Z axis.  There are also touch plates available that have a portion of their bottom surface cutout which enables you to place it on the corner of a workpiece to also set your starting position for your X/Y axes.  The concept remains the same between the two and you must provide your control software the dimensions of the touch probe for it to accurately calculate your origin.
+A typical touch plate is nothing more than a square conducting block.  There are also touch plates available that have a portion of their bottom surface cutout which enables you to place it on the corner of a workpiece to also set the starting position for your X/Y axes.  The concept remains the same between the two and you must provide your control software the dimensions of the touch plate to accurately calculate your origin.
 
 I've also seen a very simple approach to touch plates involving disposable foil tape and two alligator clips.  Taking this approach greatly reduces the amount of free X/Y/Z axes movement you need to have available above and around your workpiece.
 
@@ -10,7 +10,7 @@ I've also seen a very simple approach to touch plates involving disposable foil 
 ## Probe Related Settings
 <img src="https://user-images.githubusercontent.com/1299716/149637654-9f14e065-af46-43c8-af84-c5ece76987fc.png" width="450px"/>
 
-* **Confirm all Z-Probe actions** - Once you are familiar with how multi point probing works you may decide to skip the confirmation steps for acknowledging spindle x/y axes movement.  This will speed up the process of traveling from location to location.  All actual probing commands require confirmation prior to initiating them when performing a Multi Point probe.  Unselecting this option will also skip the confirmation step for initiating a Single Point probe.
+* **Confirm all Z-Probe actions** - Once you are familiar with how multi point probing works you may decide to skip the confirmation steps for acknowledging spindle x/y axes movement.  This will speed up the process of traveling from location to location.  All actual probing commands require confirmation prior to initiating them.  Only confirmation of X/Y movement commands meant to position the spindle, typical moves with minimal risk, can be suppressed.
 * **Z-Probe Method** - Can be _Single Point Z-Probe_ or _Multi Point Z-Probe_.  Further details are provided below.
 * **Multipoint Calculation** - Can be _Highest_, _Lowest_, _Mean distance_, or _Average distance_.  Further details are provided below.
 * **Touchplate Height** - The height of your touch plate measured in millimeters.  This value will be automatically subtracted from probing results.
