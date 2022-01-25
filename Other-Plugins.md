@@ -27,6 +27,6 @@ So let's set the negatives aside and focus on what does work 🥇
 * Telegram - stay away from anything related to z height change notifications
 
 # Wishlist
-* PrettyGcode - I gotta find the time to rework this awesome plugin to support grbl gcode
+* PrettyGcode - I have a fork of PrettyGcode available that currently supports Absolute positioning tool paths.  Here is a YouTube video of it in action:  https://youtu.be/qZgyP62RJ2Q . You can install this alternate version by using the following URL in Plugin Manager: https://github.com/synman/OctoPrint-PrettyGCode/archive/refs/heads/master.zip 
 
  
