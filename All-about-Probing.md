@@ -1,6 +1,10 @@
 ![](https://user-images.githubusercontent.com/1299716/149644523-e738f868-8308-4f89-8972-9869af59fa00.png)
 # Overview
-This page is a work in progress as bgs's probing abilities are being further built out.  As of v2.1.0, there are a couple options available to you, limited to Z-Probing for now.  If your machine is equipped, usage of a probe and touch plate greatly simplifies the process for establishing your working origin / home position.  
+If your machine is equipped, usage of a probe and touch plate greatly simplifies the process for establishing your working origin / home position.  There are a couple flavors of touch plates available and this is an important consideration when introducing probing into your CNC workflow.
+
+A typical touch plate is nothing more than a square conductor block and easily solves setting your home position for your Z axis.  There are also touch plates available that have a portion of their bottom surface cutout which enables you to place it on the corner of a workpiece to also set your starting position for your X/Y axes.  The concept remains the same between the two and you must provide your control software the dimensions of the touch probe for it to accurately calculate your origin.
+
+I've also seen a very simple approach to touch plates involving disposable foil tape and two alligator clips.  Taking this approach greatly reduces the amount of free X/Y/Z axes movement you need to have available above and around your workpiece.
 
 
 ## Probe Related Settings
