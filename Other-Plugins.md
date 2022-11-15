@@ -18,6 +18,8 @@ So let's set the negatives aside and focus on what does work 🥇
 * PSU Control
 * Gcode Editor
 * Resource Monitor
+* CNC GCode Viewer
+* Signal Notifications
 
 \* The official plugin is broken and will periodically delete controls.  Here is a good fork that fixes this bug:  https://github.com/jneilliii/octoprint-customControl/archive/devel.zip
 
