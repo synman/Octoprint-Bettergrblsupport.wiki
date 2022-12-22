@@ -8,9 +8,9 @@ Before proceeding, I highly recommend you make a base (as-built) backup of your 
 
 ## FluidNC
 
-Installing FluidNC is very easy and documented here.  Head over to the FluidNC [Releases](https://github.com/bdring/FluidNC/releases) page and download a distribution that matches your host computer (Windows == win64, Linux == posix).  I recommend grabbing the latest and greatest release.
+Installing FluidNC is very easy and well documented.  Head over to the FluidNC [Releases](https://github.com/bdring/FluidNC/releases) page and download a distribution that matches your host computer (Windows == win64, Linux == posix).  I recommend grabbing the latest and greatest release.
 
-Follow the [full install guide](http://wiki.fluidnc.com/en/installation) and then come back here for setting up your base config.yaml.
+Follow the [full install guide](http://wiki.fluidnc.com/en/installation) and then come back here for uploading and setting up your base config.yaml.
 
 ### Base config.yaml for the OpenBuilds BlackBox X32
 ```
@@ -146,6 +146,15 @@ PWM:
   tool_num: 0
   speed_map: 0=0.000% 1000=100.000%
 ```
+
+#### Uploading config.yaml
+
+<img width="50%" alt="Screenshot 2022-12-22 at 12 26 23 PM" src="https://user-images.githubusercontent.com/1299716/209193275-9cc22968-2e66-4782-a36f-468534cedff0.png">
+
+
+<img width="50%" alt="Screenshot 2022-12-22 at 12 33 46 PM" src="https://user-images.githubusercontent.com/1299716/209193335-85d7123d-49d6-4caa-a79a-9adc2bf362a3.png">
+
+
 TODO:  add examples / variations / etc for specific Blackbox X32 settings
 
 
@@ -153,7 +162,7 @@ TODO:  add examples / variations / etc for specific Blackbox X32 settings
 
 I've created a set of machine files for [Grbl_Esp32](https://github.com/synman/Grbl_Esp32/tree/main/firmware) you can flash on your BlackBox X32.  Once you have it installed, you are able to apply OTA firmware updates directly from the WebUI moving forward -- even if you want to jump to FluidNC.
 
-### Here's How
+### How to Install
 Grab the [machine file](https://github.com/synman/Grbl_Esp32/tree/main/firmware) that matches your setup.  If your setup isn't listed, create a [discussion](https://github.com/synman/Octoprint-Bettergrblsupport/discussions) and I'll do my best to accommodate your request.
 
 Follow the FluidNC installation guide documented above.  This will give us a nice clean spiffs partition for us to install Grbl_Esp32 on via an OTA.  Once the install is done, open the WebUI and use the Firmware OTA update option in ESP3D:
