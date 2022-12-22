@@ -158,6 +158,8 @@ PWM:
 TODO:  add examples / variations / etc for specific Blackbox X32 settings
 
 
+***
+
 ## Grbl_Esp32
 
 I've created a set of machine files for [Grbl_Esp32](https://github.com/synman/Grbl_Esp32/tree/main/firmware) you can flash on your BlackBox X32.  Once you have it installed, you are able to apply OTA firmware updates directly from the WebUI moving forward -- even if you want to jump to FluidNC.
