@@ -185,7 +185,7 @@ If you are driving a laser, replace the `PWM` spindle entry with `Laser`.  The F
 
 
 #### Fine-tuned config.yaml
-The below config.yaml example is what I am running on my own 750x750 Queen Bee Pro.  You will notice I have homing enabled and hard/soft limits both turned on as well.  Lastly, take a look at the PWM `speed_map` entry.  This is a cool feature that enables you to rescale your spindle speed on a custom scale.
+The below config.yaml example is what I am running on my own 750x750 Queen Bee Pro.  You will notice I have homing enabled and hard/soft limits both turned on as well.  Lastly, take a look at the PWM `speed_map` entry.  This is a cool feature that enables you to rescale your spindle speed on a custom curve.
 ```
 board: Open Builds BlackBox X32
 name: BlackBox_X32_XYYZ-DOOR
